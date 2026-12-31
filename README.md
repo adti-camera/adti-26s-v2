@@ -21,6 +21,14 @@ The ADTi 26S V2 is an ADTi self-developed 26 MP APS-C camera module using a Sony
 
 Full data: [Camera specifications](specifications/adti-26s-v2-specifications.md)
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- MAVLink control and triggering via the ADTi POS/CONTROL module
+
+Set parameters with ADTi Camera Assistant, or in QGroundControl via the POS/CONTROL module.
+
 ## Documentation
 
 | Task | Resource |
