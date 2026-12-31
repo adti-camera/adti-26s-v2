@@ -55,11 +55,3 @@ separately from the developer SDK.
    changing network settings, reconnect using the new address and
    confirm the camera is still reachable.
 
-## Notes
-
-- The SDK uses a different configuration file with the same name
-  (`sg_customization.ini`). Do not copy the SDK file into the Camera
-  Assistant folder, or the other way around.
-- Keep each camera's board address unique on the network.
-- If detection fails, check power, Ethernet link, subnet and host
-  firewall first, then the configuration file contents.
